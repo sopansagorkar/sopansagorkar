@@ -17,8 +17,18 @@
 </p>
 
 <div align="center">
-    <img src="https://github-readme-stats-faisal.vercel.app/api?username=sopansagorkar&show_icons=true&theme=light" height="165" alt="Sopan's GitHub stats" />
-    <img src="https://github-readme-stats-faisal.vercel.app/api/top-langs/?username=sopansagorkar&hide=scss,css,html&theme=light&layout=compact" height="165" alt="Top languages" />
+    <img src="https://streak-stats.demolab.com/?user=sopansagorkar" alt="Sopan's GitHub streak" />
+</br>
+  <picture>
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/sopansagorkar/sopansagorkar/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    alt="github contribution grid snake animation"
+    src="https://raw.githubusercontent.com/sopansagorkar/sopansagorkar/output/github-contribution-grid-snake.svg"
+  />
+</picture>
 </div>
 
 <br>
@@ -54,22 +64,5 @@ def 10YearsOfIT(self):
 self.12YearsOfIT()
 ```
 
-<div align="center">
-    <img src="https://streak-stats.demolab.com/?user=sopansagorkar" alt="Sopan's GitHub streak" />
-</br>
-  <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/sopansagorkar/sopansagorkar/output/github-contribution-grid-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/sopansagorkar/sopansagorkar/output/github-contribution-grid-snake.svg"
-  />
-  <img
-    alt="github contribution grid snake animation"
-    src="https://raw.githubusercontent.com/sopansagorkar/sopansagorkar/output/github-contribution-grid-snake.svg"
-  />
-</picture>
-</div>
+
 
